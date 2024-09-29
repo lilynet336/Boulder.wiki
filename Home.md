@@ -1,4 +1,4 @@
-Usage: `/whitelist <add|remove> <username>1
+Usage: `/whitelist <add|remove> <username>`
 
 Permissions: 
 - `boulder.use` - Manipulate the whitelist
